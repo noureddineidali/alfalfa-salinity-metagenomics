@@ -52,6 +52,22 @@ The R scripts in [`analysis/`](analysis/) and validated matrices in [`data/proce
 
 The source material is **root-zone soil**, not a separately isolated rhizosphere fraction. Report 1 has three samples per treatment; Report 2 reconstructs one sample per condition and does not establish a salinity treatment effect. Published abundance units and some nitrogen-function mappings remain unresolved, and most non-host fragments were unclassified with PlusPF-8. See the [dataset audit](docs/dataset_reconnaissance.md), [supplementary-data audit](docs/supplementary_data_audit.md), [processed-data validation](docs/processed_data_validation.md) and [nitrogen mapping audit](docs/nitrogen_mapping_audit.md).
 
+## What's next? From reads to genomes
+
+The completed analyses investigate salinity-associated restructuring of the alfalfa root-zone microbiome. What additional insights could we gain by reconstructing the genomes of the microorganisms represented in these communities?
+
+An ongoing extension uses the [MetaWrap2](https://github.com/ursky/MetaWrap2) framework to recover prokaryotic metagenome-assembled genomes (MAGs) and investigate the genomic and functional potential of microbial populations across salinity conditions.
+
+Complementary eukaryote-specific approaches will explore fungal diversity, functional potential and the feasibility of fungal genome reconstruction. Fungal MAG recovery remains exploratory and depends on sequencing coverage and assembly quality.
+
+This work is being developed using the high-performance computing infrastructure at Cadi Ayyad University (HPC-UCA). Genomic annotations will inform hypotheses about microbial responses, rather than demonstrate gene expression, metabolic activity or experimentally confirmed salt adaptation.
+
+<p align="center">
+  <img src="results/figures/from_reads_to_genomes.png" width="960" alt="Proposed research roadmap linking alfalfa root-zone samples under control, low and moderate salinity to read-based profiling, prokaryotic MAG recovery, complementary fungal metagenomics and gene-centric functional analysis.">
+</p>
+
+<p align="center"><em>Proposed research perspective: integrating read-based profiles with genome-resolved and fungal metagenomics. Illustrations and abundance bars are schematic.</em></p>
+
 ## Acknowledgments
 
 We thank Lv et al. (2026) for making their sequencing data and supplementary datasets publicly available, enabling independent reanalysis and methodological comparison. The original study and associated datasets are acknowledged and cited throughout this repository.

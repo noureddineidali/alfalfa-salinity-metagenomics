@@ -15,6 +15,7 @@ PUBLIC_FILES = (
     "report/alfalfa_salinity_metagenome_reanalysis.html",
     "report/alfalfa_ck1_raw_read_reconstruction.html",
     "results/figures/project_graphical_abstract.svg",
+    "results/figures/from_reads_to_genomes.png",
     "docs/dataset_reconnaissance.md",
     "docs/supplementary_data_audit.md",
     "docs/processed_data_validation.md",
