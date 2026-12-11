@@ -91,3 +91,9 @@ references/
 **/*_multiqc_data/multiqc_fastp.txt
 /results/qc/raw-read-workflow/MS-1/raw/*.html
 /results/qc/raw-read-workflow/MS-1/clean/*.html
+
+# Local HPC transfer and execution files
+/data/metadata/ena_manifest.tsv
+/ena_all_22060.out
+/project1_hpc_refactor.zip
+/rsync.out.txt
